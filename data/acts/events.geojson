@@ -1,0 +1,145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "acts-01-01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.245686,
+          31.777946
+        ]
+      },
+      "properties": {
+        "id": "acts-01-01",
+        "name": "Ascensão de Jesus",
+        "reference": "Atos 1:6-12",
+        "summary": "Jesus promete o poder do Espírito Santo para o testemunho dos discípulos e é elevado diante deles.",
+        "place": "Monte das Oliveiras",
+        "date": "c. maio de 30 d.C.",
+        "preferred_year": 30,
+        "date_from": 29,
+        "date_to": 34,
+        "alternative_year": 33,
+        "date_confidence": "estimada",
+        "location_precision": "monte",
+        "location_confidence": "alta",
+        "notes": "O monte é identificado pelo retorno narrado em 1:12; ponto exato desconhecido.",
+        "sequence": 1,
+        "sources": [
+          "https://www.bibliaonline.com.br/naa/atos/1",
+          "https://www.openbible.info/geo/modern/me461ba",
+          "https://doi.org/10.1017/S0028688513000131",
+          "https://www.nature.com/articles/306743a0"
+        ],
+        "description": "**Atos 1:6-12**\nc. maio de 30 d.C.\nMonte das Oliveiras\n\nJesus promete o poder do Espírito Santo para o testemunho dos discípulos e é elevado diante deles.\n\nO monte é identificado pelo retorno narrado em 1:12; ponto exato desconhecido.\n\nCronologia alternativa: 33 d.C."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acts-01-02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.234167,
+          31.776667
+        ]
+      },
+      "properties": {
+        "id": "acts-01-02",
+        "name": "Retorno a Jerusalém e oração",
+        "reference": "Atos 1:12-14",
+        "summary": "Os apóstolos retornam a Jerusalém e perseveram em oração com as mulheres, Maria e os irmãos de Jesus.",
+        "place": "Jerusalém",
+        "date": "c. maio de 30 d.C.",
+        "preferred_year": 30,
+        "date_from": 29,
+        "date_to": 34,
+        "alternative_year": 33,
+        "date_confidence": "estimada",
+        "location_precision": "cidade",
+        "location_confidence": "alta",
+        "notes": "Coordenada representativa da cidade; o cenáculo não é identificado com segurança.",
+        "sequence": 2,
+        "sources": [
+          "https://www.bibliaonline.com.br/naa/atos/1",
+          "https://www.openbible.info/geo/modern/m66c5b8/jerusalem",
+          "https://doi.org/10.1017/S0028688513000131",
+          "https://www.nature.com/articles/306743a0"
+        ],
+        "description": "**Atos 1:12-14**\nc. maio de 30 d.C.\nJerusalém\n\nOs apóstolos retornam a Jerusalém e perseveram em oração com as mulheres, Maria e os irmãos de Jesus.\n\nCoordenada representativa da cidade; o cenáculo não é identificado com segurança.\n\nCronologia alternativa: 33 d.C."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acts-01-03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.234167,
+          31.776667
+        ]
+      },
+      "properties": {
+        "id": "acts-01-03",
+        "name": "Escolha de Matias",
+        "reference": "Atos 1:15-26",
+        "summary": "Pedro propõe preencher a vaga de Judas. Após oração e sorteio, Matias é contado entre os onze apóstolos.",
+        "place": "Jerusalém",
+        "date": "c. maio de 30 d.C.",
+        "preferred_year": 30,
+        "date_from": 29,
+        "date_to": 34,
+        "alternative_year": 33,
+        "date_confidence": "estimada",
+        "location_precision": "cidade",
+        "location_confidence": "alta",
+        "notes": "Local exato da assembleia desconhecido. Ocorre depois da ascensão e antes de Pentecostes.",
+        "sequence": 3,
+        "sources": [
+          "https://www.bibliaonline.com.br/naa/atos/1",
+          "https://www.openbible.info/geo/modern/m66c5b8/jerusalem",
+          "https://doi.org/10.1017/S0028688513000131",
+          "https://www.nature.com/articles/306743a0"
+        ],
+        "description": "**Atos 1:15-26**\nc. maio de 30 d.C.\nJerusalém\n\nPedro propõe preencher a vaga de Judas. Após oração e sorteio, Matias é contado entre os onze apóstolos.\n\nLocal exato da assembleia desconhecido. Ocorre depois da ascensão e antes de Pentecostes.\n\nCronologia alternativa: 33 d.C."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "acts-01-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.23288,
+          31.76841
+        ]
+      },
+      "properties": {
+        "id": "acts-01-04",
+        "name": "Aceldama — Campo de Sangue",
+        "reference": "Atos 1:18-19",
+        "summary": "O relato menciona o campo associado a Judas e a sua morte, conhecido em Jerusalém como Campo de Sangue.",
+        "place": "Aceldama",
+        "date": "c. 30 d.C.; data indeterminada",
+        "preferred_year": 30,
+        "date_from": 29,
+        "date_to": 34,
+        "alternative_year": 33,
+        "date_confidence": "estimada",
+        "location_precision": "sítio tradicional",
+        "location_confidence": "média",
+        "notes": "Retrospectiva narrativa; a identificação do campo é tradicional e não comprova o ponto exato da morte.",
+        "sequence": 0,
+        "sources": [
+          "https://www.bibliaonline.com.br/naa/atos/1",
+          "https://www.openbible.info/geo/modern/m0b0e06",
+          "https://doi.org/10.1017/S0028688513000131",
+          "https://www.nature.com/articles/306743a0"
+        ],
+        "description": "**Atos 1:18-19**\nc. 30 d.C.; data indeterminada\nAceldama\n\nO relato menciona o campo associado a Judas e a sua morte, conhecido em Jerusalém como Campo de Sangue.\n\nRetrospectiva narrativa; a identificação do campo é tradicional e não comprova o ponto exato da morte.\n\nCronologia alternativa: 33 d.C."
+      }
+    }
+  ]
+}
