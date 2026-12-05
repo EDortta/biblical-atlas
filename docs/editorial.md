@@ -11,3 +11,8 @@ GeoJSON RFC 7946: WGS84, ordem longitude/latitude. Coordenadas representativas, 
 
 ## Modelo
 Identificador estável, referência, título (name), resumo, lugar, intervalo cronológico, ano preferencial e alternativo, confiança, precisão espacial, notas, fontes e sequência narrativa (0 = retrospectiva). description é a apresentação para uMap. Revisar fontes quando houver nova evidência.
+
+## Cobertura de Atos 2–28
+Os 132 novos registros cobrem episódios localizáveis e escalas relevantes. As datas preferenciais são estimativas editoriais baseadas na cronologia geral de John Stott/Colin Hemer e ESV Global Study Bible (links nos registros); os intervalos expressam incerteza, não consenso estatístico. Gálio (51–52) e a morte de Agripa I (44) são âncoras tradicionais. Para os novos registros, alternative_year igual ao preferred_year significa que nenhuma alternativa pontual foi selecionada; os limites date_from/date_to continuam válidos. Para Atos 2–8, 33 é uma hipótese cronológica de referência inicial, não uma data alternativa comprovada para cada episódio.
+
+As coordenadas novas são aproximações cartográficas de cidades, sítios, ilhas e regiões, com referência ao índice geográfico por capítulo do OpenBible.info (https://www.openbible.info/geo/preview/acts). Não foram auditadas individualmente contra cada ficha de sítio; uma revisão geográfica detalhada é recomendada, especialmente para estradas, regiões, escalas marítimas e sítios discutidos. Não são rotas reconstruídas. Discursos que mencionam lugares históricos fora do cenário narrativo não geram marcadores nesses lugares.
