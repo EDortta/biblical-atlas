@@ -1,0 +1,2006 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "peter-trip-1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.19,
+            32.28
+          ],
+          [
+            34.895,
+            31.95
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "peter-trip",
+        "name": "Viagens de Pedro",
+        "color": "#2563eb",
+        "from": "acts-08-03",
+        "to": "acts-09-07",
+        "year": 38,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 9:32-35",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peter-trip-2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.895,
+            31.95
+          ],
+          [
+            34.75,
+            32.055
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "peter-trip",
+        "name": "Viagens de Pedro",
+        "color": "#2563eb",
+        "from": "acts-09-07",
+        "to": "acts-09-08",
+        "year": 38,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 9:36-43",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peter-trip-3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.75,
+            32.055
+          ],
+          [
+            34.89,
+            32.5
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "peter-trip",
+        "name": "Viagens de Pedro",
+        "color": "#2563eb",
+        "from": "acts-09-08",
+        "to": "acts-10-03",
+        "year": 39,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 10:24-48",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "peter-trip-4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.89,
+            32.5
+          ],
+          [
+            35.234167,
+            31.776667
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "peter-trip",
+        "name": "Viagens de Pedro",
+        "color": "#2563eb",
+        "from": "acts-10-03",
+        "to": "acts-11-01",
+        "year": 39,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 11:1-18",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "philip-trip-1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.19,
+            32.28
+          ],
+          [
+            34.85,
+            31.65
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "philip-trip",
+        "name": "Missão de Filipe",
+        "color": "#15803d",
+        "from": "acts-08-02",
+        "to": "acts-08-04",
+        "year": 33,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 8:26-39",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "philip-trip-2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.85,
+            31.65
+          ],
+          [
+            34.66,
+            31.75
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "philip-trip",
+        "name": "Missão de Filipe",
+        "color": "#15803d",
+        "from": "acts-08-04",
+        "to": "acts-08-05",
+        "year": 33,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 8:40",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "philip-trip-3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.66,
+            31.75
+          ],
+          [
+            34.89,
+            32.5
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "philip-trip",
+        "name": "Missão de Filipe",
+        "color": "#15803d",
+        "from": "acts-08-05",
+        "to": "acts-08-06",
+        "year": 33,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 8:40",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.16,
+            36.2
+          ],
+          [
+            35.92,
+            36.12
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-13-01",
+        "to": "acts-13-02",
+        "year": 47,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 13:4",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.92,
+            36.12
+          ],
+          [
+            33.9,
+            35.18
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-13-02",
+        "to": "acts-13-03",
+        "year": 47,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 13:5",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.9,
+            35.18
+          ],
+          [
+            32.41,
+            34.76
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-13-03",
+        "to": "acts-13-04",
+        "year": 47,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 13:6-12",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.41,
+            34.76
+          ],
+          [
+            30.85,
+            36.96
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-13-04",
+        "to": "acts-13-05",
+        "year": 47,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 13:13",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.85,
+            36.96
+          ],
+          [
+            31.19,
+            38.31
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-13-05",
+        "to": "acts-13-06",
+        "year": 47,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 13:14-52",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.19,
+            38.31
+          ],
+          [
+            32.49,
+            37.87
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-13-06",
+        "to": "acts-14-01",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:1-7",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.49,
+            37.87
+          ],
+          [
+            32.36,
+            37.61
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-01",
+        "to": "acts-14-02",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:8-20",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.36,
+            37.61
+          ],
+          [
+            33.36,
+            37.35
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-02",
+        "to": "acts-14-03",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:20-21",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.36,
+            37.35
+          ],
+          [
+            32.36,
+            37.61
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-03",
+        "to": "acts-14-04",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:21-23",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.36,
+            37.61
+          ],
+          [
+            32.49,
+            37.87
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-04",
+        "to": "acts-14-05",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:21-23",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-11",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.49,
+            37.87
+          ],
+          [
+            31.19,
+            38.31
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-05",
+        "to": "acts-14-06",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:21-23",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-12",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31.19,
+            38.31
+          ],
+          [
+            30.85,
+            36.96
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-06",
+        "to": "acts-14-07",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:24-25",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-13",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.85,
+            36.96
+          ],
+          [
+            30.7,
+            36.89
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-07",
+        "to": "acts-14-08",
+        "year": 48,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 14:25-26",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-first-14",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.7,
+            36.89
+          ],
+          [
+            36.16,
+            36.2
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-first",
+        "name": "Primeira viagem missionária",
+        "color": "#b45309",
+        "from": "acts-14-08",
+        "to": "acts-14-09",
+        "year": 48,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 14:26-28",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.16,
+            36.2
+          ],
+          [
+            36.1,
+            36.5
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-15-06",
+        "to": "acts-15-07",
+        "year": 49,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 15:41",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.1,
+            36.5
+          ],
+          [
+            33.36,
+            37.35
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-15-07",
+        "to": "acts-16-01",
+        "year": 49,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 16:1-5",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.36,
+            37.35
+          ],
+          [
+            32.36,
+            37.61
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-16-01",
+        "to": "acts-16-02",
+        "year": 49,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 16:1-5",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.36,
+            37.61
+          ],
+          [
+            26.16,
+            39.75
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-16-02",
+        "to": "acts-16-03",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 16:6-10",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.16,
+            39.75
+          ],
+          [
+            25.52,
+            40.46
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-16-03",
+        "to": "acts-16-04",
+        "year": 50,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 16:11",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.52,
+            40.46
+          ],
+          [
+            24.41,
+            40.94
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-16-04",
+        "to": "acts-16-05",
+        "year": 50,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 16:11",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.41,
+            40.94
+          ],
+          [
+            24.29,
+            41.01
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-16-05",
+        "to": "acts-16-06",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 16:12-15",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.29,
+            41.01
+          ],
+          [
+            23.85,
+            40.82
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-16-06",
+        "to": "acts-17-01",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 17:1",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.85,
+            40.82
+          ],
+          [
+            23.49,
+            40.64
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-17-01",
+        "to": "acts-17-02",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 17:1",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.49,
+            40.64
+          ],
+          [
+            22.95,
+            40.64
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-17-02",
+        "to": "acts-17-03",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 17:1-9",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-11",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.95,
+            40.64
+          ],
+          [
+            22.2,
+            40.52
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-17-03",
+        "to": "acts-17-04",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 17:10-15",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-12",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.2,
+            40.52
+          ],
+          [
+            23.73,
+            37.97
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-17-04",
+        "to": "acts-17-05",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 17:16-21",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-13",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.73,
+            37.97
+          ],
+          [
+            22.88,
+            37.91
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-17-05",
+        "to": "acts-18-01",
+        "year": 50,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 18:1-11",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-14",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.88,
+            37.91
+          ],
+          [
+            22.99,
+            37.88
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-18-01",
+        "to": "acts-18-03",
+        "year": 52,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 18:18",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-15",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.99,
+            37.88
+          ],
+          [
+            27.34,
+            37.94
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-18-03",
+        "to": "acts-18-04",
+        "year": 52,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 18:19-21",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-16",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.34,
+            37.94
+          ],
+          [
+            34.89,
+            32.5
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-18-04",
+        "to": "acts-18-05",
+        "year": 52,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 18:22",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-second-17",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.89,
+            32.5
+          ],
+          [
+            36.16,
+            36.2
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-second",
+        "name": "Segunda viagem missionária",
+        "color": "#be123c",
+        "from": "acts-18-05",
+        "to": "acts-18-06",
+        "year": 52,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 18:22-23",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.16,
+            36.2
+          ],
+          [
+            31,
+            39
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-18-06",
+        "to": "acts-18-07",
+        "year": 53,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 18:23",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            31,
+            39
+          ],
+          [
+            27.34,
+            37.94
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-18-07",
+        "to": "acts-19-01",
+        "year": 53,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 19:1-7",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.34,
+            37.94
+          ],
+          [
+            22.7,
+            40.9
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-19-01",
+        "to": "acts-20-01",
+        "year": 56,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 20:1-2",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.7,
+            40.9
+          ],
+          [
+            22.5,
+            38
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-01",
+        "to": "acts-20-02",
+        "year": 57,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 20:2-3",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.5,
+            38
+          ],
+          [
+            24.29,
+            41.01
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-02",
+        "to": "acts-20-03",
+        "year": 57,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 20:6",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.29,
+            41.01
+          ],
+          [
+            26.16,
+            39.75
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-03",
+        "to": "acts-20-04",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 20:7-12",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.16,
+            39.75
+          ],
+          [
+            26.34,
+            39.49
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-04",
+        "to": "acts-20-05",
+        "year": 57,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 20:13-14",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.34,
+            39.49
+          ],
+          [
+            26.55,
+            39.1
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-05",
+        "to": "acts-20-06",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 20:14",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.55,
+            39.1
+          ],
+          [
+            26.13,
+            38.37
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-06",
+        "to": "acts-20-07",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 20:15",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.13,
+            38.37
+          ],
+          [
+            26.98,
+            37.69
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-07",
+        "to": "acts-20-08",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 20:15",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-11",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.98,
+            37.69
+          ],
+          [
+            27.28,
+            37.53
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-08",
+        "to": "acts-20-09",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 20:17-38",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-12",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.28,
+            37.53
+          ],
+          [
+            27.29,
+            36.89
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-20-09",
+        "to": "acts-21-01",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 21:1",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-13",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.29,
+            36.89
+          ],
+          [
+            28.22,
+            36.44
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-21-01",
+        "to": "acts-21-02",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 21:1",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-14",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.22,
+            36.44
+          ],
+          [
+            29.32,
+            36.26
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-21-02",
+        "to": "acts-21-03",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 21:1-2",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-15",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.32,
+            36.26
+          ],
+          [
+            35.2,
+            33.27
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-21-03",
+        "to": "acts-21-04",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 21:3-6",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-16",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.2,
+            33.27
+          ],
+          [
+            35.07,
+            32.92
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-21-04",
+        "to": "acts-21-05",
+        "year": 57,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 21:7",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-17",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.07,
+            32.92
+          ],
+          [
+            34.89,
+            32.5
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-21-05",
+        "to": "acts-21-06",
+        "year": 57,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 21:8-14",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "paul-third-18",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.89,
+            32.5
+          ],
+          [
+            35.234167,
+            31.776667
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "paul-third",
+        "name": "Terceira viagem missionária",
+        "color": "#0f766e",
+        "from": "acts-21-06",
+        "to": "acts-21-07",
+        "year": 57,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 21:15-26",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.89,
+            32.5
+          ],
+          [
+            35.37,
+            33.56
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-01",
+        "to": "acts-27-02",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:3",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.37,
+            33.56
+          ],
+          [
+            29.99,
+            36.26
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-02",
+        "to": "acts-27-03",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:5-6",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            29.99,
+            36.26
+          ],
+          [
+            27.38,
+            36.69
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-03",
+        "to": "acts-27-04",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:7",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.38,
+            36.69
+          ],
+          [
+            26.31,
+            35.31
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-04",
+        "to": "acts-27-05",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:7-8",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            26.31,
+            35.31
+          ],
+          [
+            24.81,
+            34.93
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-05",
+        "to": "acts-27-06",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:8-12",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.81,
+            34.93
+          ],
+          [
+            24.09,
+            34.84
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-06",
+        "to": "acts-27-07",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:13-17",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.09,
+            34.84
+          ],
+          [
+            14.43,
+            35.89
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-07",
+        "to": "acts-27-08",
+        "year": 59,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 27:39-44",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.43,
+            35.89
+          ],
+          [
+            15.29,
+            37.06
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-27-08",
+        "to": "acts-28-03",
+        "year": 60,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 28:11-12",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.29,
+            37.06
+          ],
+          [
+            15.65,
+            38.11
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-28-03",
+        "to": "acts-28-04",
+        "year": 60,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 28:13",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.65,
+            38.11
+          ],
+          [
+            14.12,
+            40.82
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-28-04",
+        "to": "acts-28-05",
+        "year": 60,
+        "mode": "maritime",
+        "certainty": "schematic",
+        "reference": "Atos 28:13-14",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-11",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.12,
+            40.82
+          ],
+          [
+            13.1,
+            41.46
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-28-05",
+        "to": "acts-28-06",
+        "year": 60,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 28:15",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-12",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.1,
+            41.46
+          ],
+          [
+            12.9,
+            41.57
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-28-06",
+        "to": "acts-28-07",
+        "year": 60,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 28:15",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rome-13",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.9,
+            41.57
+          ],
+          [
+            12.48,
+            41.89
+          ]
+        ]
+      },
+      "properties": {
+        "journey": "rome",
+        "name": "Viagem a Roma",
+        "color": "#7c3aed",
+        "from": "acts-28-07",
+        "to": "acts-28-08",
+        "year": 60,
+        "mode": "unknown",
+        "certainty": "schematic",
+        "reference": "Atos 28:16-28",
+        "notes": "Ligação esquemática entre escalas; não representa a rota efetivamente percorrida."
+      }
+    }
+  ]
+}
