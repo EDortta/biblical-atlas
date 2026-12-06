@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "jerusalem-temple-active",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2354,
+          31.7781
+        ]
+      },
+      "properties": {
+        "entity_id": "jerusalem-temple",
+        "name": "Segundo Templo — Jerusalém",
+        "category": "structure",
+        "state": "active",
+        "valid_from": -9,
+        "valid_to": 69,
+        "certainty": "estimated",
+        "sources": [
+          "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=105"
+        ],
+        "notes": "Complexo herodiano em uso; obras continuaram após a dedicação. Ponto aproximado."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jerusalem-temple-ruins",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2354,
+          31.7781
+        ]
+      },
+      "properties": {
+        "entity_id": "jerusalem-temple",
+        "name": "Segundo Templo — destruição",
+        "category": "structure",
+        "state": "ruins",
+        "valid_from": 70,
+        "valid_to": 70,
+        "certainty": "estimated",
+        "sources": [
+          "https://www.gov.il/en/pages/jerusalem-the-upper-city-during-the-second-temple-period"
+        ],
+        "notes": "Destruição romana em 70; resolução anual, não data exata."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colosseum-construction",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4922,
+          41.8902
+        ]
+      },
+      "properties": {
+        "entity_id": "colosseum",
+        "name": "Anfiteatro Flávio",
+        "category": "structure",
+        "state": "construction",
+        "valid_from": 72,
+        "valid_to": 79,
+        "certainty": "estimated",
+        "sources": [
+          "https://colosseo.it/sito/wp-content/uploads/2018/11/Colosseo_carta-dei-servizi.pdf#page=3"
+        ],
+        "notes": "Construção iniciada em 72; inauguração em 80. Ponto aproximado."
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "colosseum-active",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4922,
+          41.8902
+        ]
+      },
+      "properties": {
+        "entity_id": "colosseum",
+        "name": "Anfiteatro Flávio",
+        "category": "structure",
+        "state": "active",
+        "valid_from": 80,
+        "valid_to": 523,
+        "certainty": "estimated",
+        "sources": [
+          "https://colosseo.it/sito/wp-content/uploads/2018/11/Colosseo_carta-dei-servizi.pdf#page=3"
+        ],
+        "notes": "Inauguração em 80; último espetáculo documentado em 523, não data de abandono."
+      }
+    }
+  ]
+}
