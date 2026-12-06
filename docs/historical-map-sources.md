@@ -28,3 +28,15 @@ Objetivo: representar o ambiente geográfico, político e humano contemporâneo 
 - Distinguir rede viária documentada de trajetória bíblica esquemática.
 - Preservar dados locais versionados para reconstrução offline no Lumina Scriptura.
 - A cartografia moderna é uma opção de comparação, não contexto histórico.
+
+## Regra temporal aprovada — 06/12/2026
+
+A cultura ou civilização de origem não determina visibilidade. Uma obra helenística, persa ou egípcia pode estar em uso, reconstruída ou em ruínas durante uma viagem apostólica. Excluir elementos posteriores à data consultada; incluir anteriores quando existe evidência de permanência material, com estado correspondente. Não confundir fim de uso com desaparecimento físico.
+
+Cada lugar, infraestrutura ou construção deve admitir fases distintas, com geometria própria quando necessário: construção, em uso, abandono, ruína, reconstrução, remoção. Cada fase possui intervalo de início/fim, incerteza, evidência e fonte. Data de atestação é evidência distinta da data de construção. A cultura é metadado descritivo, nunca filtro temporal obrigatório.
+
+Anos históricos: inteiros em numeração astronômica (0 = 1 a.C.; -1 = 2 a.C.), intervalos inclusivos; converter para exibição a.C./d.C. Um intervalo de datas possíveis não significa presença comprovada durante todo o intervalo. Dados incertos aparecem separadamente, sem atribuir certeza artificial.
+
+O recorte físico AWMC inicial usou códigos R como aproximação editorial; não é regra geral de seleção. Antes da curadoria definitiva, recuperar dados excluídos por códigos de período e interpretar o significado temporal da fonte; geografia física sem data permanece camada aproximada separada, nunca evidência de construção. Não inferir desaparecimento ou sobrevivência apenas pelos códigos.
+
+No Lumina Maps, a mesma data selecionada na linha do tempo para viagens/eventos governa as fases visíveis. Modo acumulado de eventos não acumula estruturas destruídas/removidas: contexto físico representa o estado na data selecionada. Camadas por categoria (cidades, edifícios, estradas, portos, ruínas, territórios), não por civilização.
